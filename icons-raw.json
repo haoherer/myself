@@ -1,0 +1,91 @@
+{
+  "name": "Surge 策略组图标（手绘无边框）",
+  "description": "108x108 透明 PNG, 无边框手绘风",
+  "icons": [
+    {
+      "name": "节点选择",
+      "category": "代理",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/NodeSelect.png"
+    },
+    {
+      "name": "YouTube",
+      "category": "流媒体",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/YouTube.png"
+    },
+    {
+      "name": "Google",
+      "category": "工具",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/Google.png"
+    },
+    {
+      "name": "OpenAI",
+      "category": "AI",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/OpenAI.png"
+    },
+    {
+      "name": "Facebook",
+      "category": "社交",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/Facebook.png"
+    },
+    {
+      "name": "Telegram",
+      "category": "社交",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/Telegram.png"
+    },
+    {
+      "name": "Netflix",
+      "category": "流媒体",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/Netflix.png"
+    },
+    {
+      "name": "PikPak",
+      "category": "工具",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/PikPak.png"
+    },
+    {
+      "name": "PayPal",
+      "category": "金融",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/PayPal.png"
+    },
+    {
+      "name": "游戏",
+      "category": "娱乐",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/Game.png"
+    },
+    {
+      "name": "OneDrive",
+      "category": "云盘",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/OneDrive.png"
+    },
+    {
+      "name": "Microsoft",
+      "category": "系统",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/Microsoft.png"
+    },
+    {
+      "name": "Apple 智能",
+      "category": "系统",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/AppleAI.png"
+    },
+    {
+      "name": "Apple",
+      "category": "系统",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/Apple.png"
+    },
+    {
+      "name": "广告拦截",
+      "category": "代理",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/AdBlock.png"
+    },
+    {
+      "name": "全球直连",
+      "category": "代理",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/Direct.png"
+    },
+    {
+      "name": "漏网之鱼",
+      "category": "代理",
+      "url": "https://raw.githubusercontent.com/haoherer/myself/main/icons/Final.png"
+    }
+  ]
+}
